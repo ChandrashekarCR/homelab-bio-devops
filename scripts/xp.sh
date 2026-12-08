@@ -18,7 +18,7 @@ sum_xp() {
 earned_xp=$(sum_xp '^[[:space:]]*- \[[xX]\]' )
 total=$(sum_xp '^[[:space:]]*- \[[ xX]\]')
 # level thresholds: "xp:name"
-levels=("0:Tinkerer" "400:Apprentice Sysadmin" "900:Network Wrangler" "1500:Service Builder" "2200:Reliability Guardian" "3000:Team-Ready Engineer")
+levels=("0:Tinkerer" "400:Apprentice Sysadmin" "900:Network Engineer" "1500:Service Builder" "2200:Reliability Guardian" "3000:Team-Ready Engineer")
 level=1 name="" next=""
 for i in "${!levels[@]}"; do
     min=${levels[$i]%%:*}
