@@ -1,134 +1,133 @@
 # 🗺️ Homelab Quest: Progress
 
 Run `scripts/xp.sh` to see your level. Tick a box only when its
-"Prove it" step passed.
+"Prove it" step passed. Ticking happens in the PR that finishes the quest.
 
-## ⚔️ Week 1 · Sprint 1 · Foundations (v0.1.0)
-- [ ] D00.1 Install the toolbox · 25 XP
-- [ ] D00.2 Build the progress tracker · 25 XP
-- [ ] D00.3 Project board, milestones and labels · 25 XP
-- [ ] D00.4 Week 1 issues as user stories · 25 XP
-- [ ] D00★ Write docs/notes/why.md · 25 XP
-- [ ] D01.1 Diagnose the diverged master · 25 XP
-- [ ] D01.2 Rescue master safely · 25 XP
-- [ ] D01.3 First proper issue → branch → PR → merge · 25 XP
-- [ ] D01.4 Write the branch and commit conventions · 25 XP
-- [ ] D01★ Reflog time-travel drill · 25 XP
-- [ ] D01★ Fix main/master drift in the agent docs · 25 XP
-- [ ] D02.1 Read a unit file like a pro · 25 XP
-- [ ] D02.2 Find and fix the teardown bugs · 25 XP
-- [ ] D02.3 Rebuild lab-hello hardened, prove it, tear it down · 25 XP
-- [ ] D02.4 Make CI check labs/ · 25 XP
-- [ ] D02★ Replace cron with a systemd timer · 25 XP
-- [ ] D03.1 Measure the baseline (docs/server.md) · 25 XP
-- [ ] D03.2 Make a container by hand with unshare · 25 XP
-- [ ] D03.3 LXD lab platform from a preseed file · 25 XP
-- [ ] D03.4 Preflight + box lifecycle scripts · 25 XP
-- [ ] D03★ Snapshot, break, restore a box · 25 XP
-- [ ] D04.1 Map your real network (docs/networking.md) · 25 XP
-- [ ] D04.2 DHCP reservation for nilayam · 25 XP
-- [ ] D04.3 Build the mini-internet (netlab) · 25 XP
-- [ ] D04.4 Follow a packet with tcpdump · 25 XP
-- [ ] D04★ DNS by hand with dig +trace · 25 XP
-- [ ] D05.1 Catch a TCP handshake · 25 XP
-- [ ] D05.2 NAT and port forwarding in netlab · 25 XP
-- [ ] D05.3 ufw on prod with auto-rollback · 25 XP
-- [ ] D05.4 Exposure review · 25 XP
-- [ ] D05★ Simulate CGNAT in netlab · 50 XP
-- [ ] D06.1 Laptop key and SSH alias · 25 XP
-- [ ] D06.2 Harden sshd with a drop-in and rollback · 25 XP
-- [ ] D06.3 ProxyJump into a lab box · 25 XP
-- [ ] D06.4 Threat model v1 · 25 XP
-- [ ] D06★ SSH local port forward · 25 XP
-- [ ] D07.1 Boss: The Broken Box (5 faults × 30) · 150 XP
-- [ ] D07.2 Sprint review and retro · 25 XP
-- [ ] D07.3 CHANGELOG, tag and release v0.1.0 · 50 XP
-- [ ] D07.4 Flashcard review · 25 XP
-- [ ] D07★ Beat the boss in under 45 minutes · 50 XP
+## ⚔️ Week 1 · Foundations (v0.1.0)
+- [ ] D01.1 Sync master and park the stray change · 25 XP
+- [ ] D01.2 Install and log in to the GitHub CLI · 25 XP
+- [ ] D01.3 Lap 1, hand-held: the new PROGRESS.md · 50 XP
+- [ ] D01.4 Lap 2, on your own: server inventory · 25 XP
+- [ ] D01★ Prune merged remote branches · 25 XP
+- [ ] D02.1 Read the permissions you already have · 25 XP
+- [ ] D02.2 people.tsv and the access model doc · 25 XP
+- [ ] D02.3 homelab-admins group and ACLs, as a script · 25 XP
+- [ ] D02.4 sudo audit · 25 XP
+- [ ] D02★ setgid and umask experiment · 25 XP
+- [ ] D03.1 Prove the drift · 25 XP
+- [ ] D03.2 smb.conf rewritten on the access model · 25 XP
+- [ ] D03.3 Idempotent setup script reads people.tsv · 25 XP
+- [ ] D03.4 bats test and green CI · 25 XP
+- [ ] D03.5 Access matrix proven with smbclient · 25 XP
+- [ ] D03★ hosts allow (defence in depth) · 25 XP
+- [ ] D04.1 Anatomy of a unit · 25 XP
+- [ ] D04.2 Finish #25 by rebasing an old branch · 25 XP
+- [ ] D04.3 homelab-health service and timer · 25 XP
+- [ ] D04.4 Persistent journal and five queries · 25 XP
+- [ ] D04★ Boot time with systemd-analyze · 25 XP
+- [ ] D05.1 Your address facts · 25 XP
+- [ ] D05.2 DHCP reservation for nilayam · 25 XP
+- [ ] D05.3 Watch a TCP handshake with tcpdump · 25 XP
+- [ ] D05.4 DNS by hand with dig · 25 XP
+- [ ] D05.5 Network map (docs/networking.md) · 25 XP
+- [ ] D05★ ARP table and traceroute · 25 XP
+- [ ] D06.1 How Tailscale reached home · 25 XP
+- [ ] D06.2 Tags and groups designed · 25 XP
+- [ ] D06.3 ACL policy as code, applied · 25 XP
+- [ ] D06.4 ACL test matrix passes · 25 XP
+- [ ] D06★ Policy deployed by GitHub Actions (GitOps) · 50 XP
+- [ ] D07.1 Default-deny ufw with auto-rollback · 25 XP
+- [ ] D07.2 Exposure review with nmap · 25 XP
+- [ ] D07.3 Boss: The Travel Test (6 checks × 25) · 150 XP
+- [ ] D07.4 CHANGELOG, tag and release v0.1.0 · 50 XP
+- [ ] D07.5 Sprint retro · 25 XP
+- [ ] D07★ Travel Test in under 30 minutes · 50 XP
 
-## 🛡️ Week 2 · Sprint 2 · Family services (v0.2.0)
-- [ ] D08.1 User stories and requirements · 25 XP
-- [ ] D08.2 Capacity estimates · 25 XP
-- [ ] D08.3 Architecture, data flow and failure modes · 25 XP
-- [ ] D08.4 ADRs for the big decisions · 25 XP
-- [ ] D08★ Availability maths · 25 XP
-- [ ] D09.1 Data classification, RPO and RTO · 25 XP
-- [ ] D09.2 restic repo and first backup · 25 XP
-- [ ] D09.3 Backup timer and retention · 25 XP
-- [ ] D09.4 Timed restore drill · 25 XP
-- [ ] D09★ Second copy off the box · 50 XP
-- [ ] D10.1 Docker under the hood (lab) · 25 XP
-- [ ] D10.2 Jellyfin as code (pinned, limited) · 25 XP
-- [ ] D10.3 Redeploy safely and verify · 25 XP
-- [ ] D10.4 Jellyfin service card · 25 XP
-- [ ] D10★ Safe Docker clean-up · 25 XP
-- [ ] D11.1 Lab Pi-hole on :5353 and teardown · 25 XP
-- [ ] D11.2 Free port 53 safely · 25 XP
-- [ ] D11.3 Prod Pi-hole as code with local DNS · 25 XP
-- [ ] D11.4 Canary rollout · 25 XP
-- [ ] D11★ ADR: what happens when DNS dies · 25 XP
-- [ ] D12.1 CGNAT check and ADR · 25 XP
-- [ ] D12.2 WireGuard keys and peers in netlab · 25 XP
-- [ ] D12.3 Tunnel through the port forward · 25 XP
-- [ ] D12.4 DuckDNS updater timer · 25 XP
-- [ ] D12★ Break the tunnel three ways · 25 XP
-- [ ] D13.1 Prod wg0, firewall and router forward · 25 XP
-- [ ] D13.2 add-peer script and your phone · 25 XP
-- [ ] D13.3 Samba, Jellyfin and SSH over VPN · 25 XP
-- [ ] D13.4 Onboard one parent (canary) · 25 XP
-- [ ] D13★ Samba hosts allow (defence in depth) · 25 XP
-- [ ] D14.1 Boss: The Café Test (6 checks × 25) · 150 XP
-- [ ] D14.2 Game day and postmortem · 50 XP
+## 🛡️ Week 2 · Family services (v0.2.0)
+- [ ] D08.1 Inside a running container · 25 XP
+- [ ] D08.2 RAM budget (docs/capacity.md) · 25 XP
+- [ ] D08.3 Jellyfin as code: pinned, limited, healthy · 25 XP
+- [ ] D08.4 Jellyfin users from people.tsv · 25 XP
+- [ ] D08★ deploy.sh with verify · 25 XP
+- [ ] D09.1 Bandwidth maths · 25 XP
+- [ ] D09.2 Jellyfin over tailnet HTTPS · 25 XP
+- [ ] D09.3 Per-user bitrate limits, transcode tested · 25 XP
+- [ ] D09.4 Onboard one family member (canary) · 25 XP
+- [ ] D09★ ADR: why not Funnel · 25 XP
+- [ ] D10.1 DNS deep dive on your own box · 25 XP
+- [ ] D10.2 Free port 53 safely · 25 XP
+- [ ] D10.3 Pi-hole as code · 25 XP
+- [ ] D10.4 Local names and client groups · 25 XP
+- [ ] D10.5 Canary, then the whole house and the tailnet · 25 XP
+- [ ] D10★ ADR: what happens when DNS dies · 25 XP
+- [ ] D11.1 Anatomy of the Nextcloud snap · 25 XP
+- [ ] D11.2 Off port 80, trusted domains, serve · 25 XP
+- [ ] D11.3 Users, groups and quotas from people.tsv · 25 XP
+- [ ] D11.4 Nextcloud export works · 25 XP
+- [ ] D11★ Samba folders inside Nextcloud · 25 XP
+- [ ] D12.1 Data classification, RPO and RTO · 25 XP
+- [ ] D12.2 restic repo and first backup · 25 XP
+- [ ] D12.3 Backup timer and retention · 25 XP
+- [ ] D12.4 Timed restore drill · 25 XP
+- [ ] D12★ Second copy off the box · 50 XP
+- [ ] D13.1 scripts/check.sh · 25 XP
+- [ ] D13.2 Tests for the people.tsv parser · 25 XP
+- [ ] D13.3 CI validates compose and YAML · 25 XP
+- [ ] D13.4 Branch protection ruleset · 25 XP
+- [ ] D13★ Renovate pins stay fresh · 25 XP
+- [ ] D13★ git bisect drill · 25 XP
+- [ ] D14.1 Boss: The Broken Box (5 faults × 30) · 150 XP
+- [ ] D14.2 Blameless postmortem · 25 XP
 - [ ] D14.3 Release v0.2.0 · 25 XP
 - [ ] D14.4 Sprint retro · 25 XP
-- [ ] D14★ Parent acceptance test · 50 XP
+- [ ] D14★ All five faults in under 45 minutes · 50 XP
 
-## 🚀 Week 3 · Sprint 3 · Engineer like a team (v1.0.0)
-- [ ] D15.1 bats tests for xp.sh · 25 XP
-- [ ] D15.2 Make preflight testable · 25 XP
-- [ ] D15.3 CI pipeline with quality gates · 25 XP
-- [ ] D15.4 Branch protection · 25 XP
-- [ ] D15★ git bisect drill · 25 XP
-- [ ] D15★ Secret scanning · 25 XP
-- [ ] D16.1 Ansible install, inventory, ping · 25 XP
-- [ ] D16.2 base role on a lab box · 25 XP
-- [ ] D16.3 samba role, idempotent · 25 XP
-- [ ] D16.4 Check-mode diff against prod · 25 XP
-- [ ] D16★ ansible-lint clean · 25 XP
-- [ ] D17.1 Prometheus + Grafana stack as code · 25 XP
-- [ ] D17.2 PromQL + dashboards as code · 25 XP
-- [ ] D17.3 Alert rules + unit tests in CI · 25 XP
-- [ ] D17.4 Alerts to my phone (+ drills) · 25 XP
-- [ ] D17.5 Custom metrics: SMART + backups · 25 XP
-- [ ] D17.6 Family status page · 25 XP
-- [ ] D17★ Dead man's switch (Watchdog) · 25 XP
-- [ ] D17★ Logs with Loki + Alloy · 50 XP
-- [ ] D18.1 TLS by hand with openssl · 25 XP
-- [ ] D18.2 Caddy with internal names · 25 XP
-- [ ] D18.3 Wildcard certificate via DuckDNS · 25 XP
-- [ ] D18.4 Split-horizon DNS verified · 25 XP
-- [ ] D18★ Build the Caddy image in GitHub Actions · 50 XP
-- [ ] D19.1 Smoke tests · 25 XP
-- [ ] D19.2 converge.sh, timer and freeze switch · 25 XP
-- [ ] D19.3 Release → automatic deploy · 25 XP
-- [ ] D19.4 Rollback drill · 25 XP
-- [ ] D19★ Dependabot · 25 XP
-- [ ] D20.1 SLOs and error budget · 25 XP
-- [ ] D20.2 Three runbooks · 25 XP
-- [ ] D20.3 Security review · 25 XP
-- [ ] D20.4 Family guide and emergency sheet · 25 XP
-- [ ] D20★ STRIDE threat model · 25 XP
-- [ ] D21.1 Final boss: rebuild scoreboard · 150 XP
-- [ ] D21.2 Portfolio README and case study · 50 XP
-- [ ] D21.3 Release v1.0.0 · 25 XP
-- [ ] D21.4 Campaign retro and next quest · 25 XP
-- [ ] D21★ Recovery time under 45 minutes · 50 XP
+## 🚀 Week 3 · Run it like production (v1.0.0)
+- [ ] D15.1 Monitoring stack as code · 25 XP
+- [ ] D15.2 Ten PromQL queries · 25 XP
+- [ ] D15.3 Dashboards provisioned from git · 25 XP
+- [ ] D15.4 Grafana roles from people.tsv · 25 XP
+- [ ] D15★ Logs with Loki · 50 XP
+- [ ] D16.1 Telegram bot and Alertmanager · 25 XP
+- [ ] D16.2 Alert rules, unit-tested in CI · 25 XP
+- [ ] D16.3 Blackbox probes for every service · 25 XP
+- [ ] D16.4 Backup freshness metric · 25 XP
+- [ ] D16.5 Fire drill · 25 XP
+- [ ] D16★ Dead man's switch · 25 XP
+- [ ] D17.1 TLS by hand with openssl · 25 XP
+- [ ] D17.2 Caddy as the LAN front door · 25 XP
+- [ ] D17.3 Names for every service · 25 XP
+- [ ] D17.4 Trust the CA on your devices · 25 XP
+- [ ] D17★ Homepage dashboard · 25 XP
+- [ ] D18.1 LLDAP running, people imported · 25 XP
+- [ ] D18.2 Grafana on LDAP · 25 XP
+- [ ] D18.3 Jellyfin on LDAP · 25 XP
+- [ ] D18.4 Nextcloud on LDAP · 25 XP
+- [ ] D18.5 One password change, three services · 25 XP
+- [ ] D19.1 Automatic security updates · 25 XP
+- [ ] D19.2 sshd hardened, fail2ban on · 25 XP
+- [ ] D19.3 lynis before and after · 25 XP
+- [ ] D19.4 Image scanning in CI · 25 XP
+- [ ] D19.5 Secrets encrypted with sops · 25 XP
+- [ ] D19★ Vaultwarden for the family · 50 XP
+- [ ] D20.1 Inventory and ad-hoc commands · 25 XP
+- [ ] D20.2 base role · 25 XP
+- [ ] D20.3 samba role, idempotent · 25 XP
+- [ ] D20.4 compose services role · 25 XP
+- [ ] D20.5 Check-mode diff against prod · 25 XP
+- [ ] D20★ ansible-lint in CI · 25 XP
+- [ ] D21.1 Final boss: rebuild in LXD · 150 XP
+- [ ] D21.2 ADR: the Proxmox migration · 25 XP
+- [ ] D21.3 Portfolio README and case study · 50 XP
+- [ ] D21.4 Release v1.0.0 · 25 XP
+- [ ] D21.5 Campaign retro and next quest · 25 XP
+- [ ] D21★ Rebuild in under 60 minutes · 50 XP
 
 ## 🏅 Badges
-- [ ] 🐙 Git Rescuer (D01) · [ ] 🧰 Unit Whisperer (D02) · [ ] 📦 Box Wrangler (D03)
-- [ ] 🛰️ Packet Tracker (D04) · [ ] 🧱 Firewall Tamer (D05) · [ ] 🗝️ Keymaster (D06)
-- [ ] 🐉 Box Slayer (D07) · [ ] 📐 Architect (D08) · [ ] 💾 Data Guardian (D09)
-- [ ] 🐳 Container Captain (D10) · [ ] 🕳️ DNS Sinkholer (D11) · [ ] 🌉 Tunnel Builder (D12–13)
-- [ ] ☕ Café Champion (D14) · [ ] 🤖 Pipeline Pilot (D15) · [ ] 🎻 Conductor (D16)
-- [ ] 👀 Watchtower (D17) · [ ] 🔒 Lock Smith (D18) · [ ] 🚚 Delivery Driver (D19)
-- [ ] 🧑‍🚒 On-call Hero (D20) · [ ] 🏆 Team-Ready (D21)
+- [ ] 🧭 Pathfinder (D01) · [ ] 👑 Gatekeeper (D02) · [ ] 📂 Share Smith (D03)
+- [ ] 🧰 Unit Whisperer (D04) · [ ] 🛰️ Packet Tracker (D05) · [ ] 🕸️ Mesh Weaver (D06)
+- [ ] 🧳 Traveller (D07) · [ ] 🐳 Container Captain (D08) · [ ] 🎬 Streamer (D09)
+- [ ] 🕳️ DNS Sinkholer (D10) · [ ] ☁️ Cloud Keeper (D11) · [ ] 💾 Data Guardian (D12)
+- [ ] 🤖 Gatekeeper of master (D13) · [ ] 🐉 Box Slayer (D14) · [ ] 👀 Watchtower (D15)
+- [ ] 📟 On-call (D16) · [ ] 🔒 Lock Smith (D17) · [ ] 🪪 Identity Keeper (D18)
+- [ ] 🛡️ Hardener (D19) · [ ] 🎻 Conductor (D20) · [ ] 🏆 Rebuilder (D21)
