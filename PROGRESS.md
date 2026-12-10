@@ -4,10 +4,10 @@ Run `scripts/xp.sh` to see your level. Tick a box only when its
 "Prove it" step passed. Ticking happens in the PR that finishes the quest.
 
 ## ⚔️ Week 1 · Foundations (v0.1.0)
-- [ ] D01.1 Sync master and park the stray change · 25 XP
-- [ ] D01.2 Install and log in to the GitHub CLI · 25 XP
-- [ ] D01.3 Lap 1, hand-held: the new PROGRESS.md · 50 XP
-- [ ] D01.4 Lap 2, on your own: server inventory · 25 XP
+- [x] D01.1 Sync master and park the stray change · 25 XP
+- [x] D01.2 Install and log in to the GitHub CLI · 25 XP
+- [x] D01.3 Lap 1, hand-held: the new PROGRESS.md · 50 XP
+- [x] D01.4 Lap 2, on your own: server inventory · 25 XP
 - [ ] D01★ Prune merged remote branches · 25 XP
 - [ ] D02.1 Read the permissions you already have · 25 XP
 - [ ] D02.2 people.tsv and the access model doc · 25 XP
